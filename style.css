@@ -1,0 +1,29 @@
+h1{color: red;}
+h3{
+
+    color: navy;
+    font-size: 30px;
+    text-decoration: underline;
+    text-align: left;
+}
+/* index.html style*/
+.popular_items{
+    list-style-type: upper-roman;
+}
+img{
+    border-radius: 9px;
+}
+.yellow
+{
+    color: yellow;
+}
+.green{
+    color: green;
+}
+ul,table,h3{
+    color: violet;
+}
+h3{
+    background-color: lightblue;
+}
+

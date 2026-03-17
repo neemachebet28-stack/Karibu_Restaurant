@@ -4,14 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Karibu_Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        a:link{
+color: brown;
+        }
+        a:visited{
+            color: yellow;
+        }
+        a:active{
+            color: blue;
+        }
+        a:hover{
+            color: white;
+        }
+        a{
+            text-decoration: none;
+        }
+        a{
+            margin-right: 50px;
+        }
+    </style>
 </head>
-<body>
-    <h1>Karibu Restaurant</h1>
-    <img src="restaurant.jpg.jpeg" alt="Our Beautiful Restaurant" width="350" height="350">
-    <p>Welcome to Karibu Restaurant.We serve delicious meals prepared with fresh ingredients.<br> Our menu includes traditional and modern dishes for everyone to enjoy.
+
+<nav>
+<ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="menu.html">MENU</a></li>
+    <li><a href="OurServices..html">SERVICES</a></li>
+    <li><a href="Contacts.html">CONTACTS</a></li>
+</nav>
+<body style="background-color: lightgreen;">
+    <h1 style="color: navy;font-size: 50; text-align: center;">Karibu Restaurant</h1>
+    <img src="restaurant.jpg.jpeg" alt="Our Beautiful Restaurant" width="350" height="350" ">
+    <p style="text-align: center;">Welcome to Karibu Restaurant.We serve delicious meals prepared with fresh ingredients.<br> Our menu includes traditional and modern dishes for everyone to enjoy.
 </p>
-<h3>Our Menu</h3>
-<table border="1">
+<h3 style="text-align: center;">Our Menu</h3>
+<table border="1" id="table">
     <tr>
         <th>Meal</th>
         <th>Description</th>
@@ -44,17 +73,19 @@
 
 </table>
 
-<h3>Popular Items
+
+
+<h3 style="color:navy;text-align: center;">Popular Items
 </h3>
-<ol>
+<ol class="popular_items">
     <li>Pilau</li>
     <li>Chicken & Chips</li>
     <li>Ugali & Sukuma</li>
     <li>Chapati & Beans</li>
     
 </ol>
-<h3>Customer Login</h3>
-<form>
+<h3 style="color: navy;text-align: center;">Customer Login</h3>
+<form style="background-color: gray;">
     <label>Username:</label><br>
     <input type="text" name="name"><br>
     <label>Password:</label><br>
@@ -62,8 +93,8 @@
     <button type="submit">Login</button>
 </form>
 
-<h3>Make a Reservation</h3>
-<form>
+<h3 style="color: navy;text-align: center;">Make a Reservation</h3>
+<form style="background-color: gray;">
     <label>Name:</label><br>
     <input type="text" name="name"><br>
    <label>Email:</label><br>
@@ -77,4 +108,5 @@
 </form>
 
 </body>
+<a href="Services..html">OUR SERVICES</a>
 </html>
