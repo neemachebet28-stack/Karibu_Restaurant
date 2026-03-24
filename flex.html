@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox layout</title>
+    <style>
+        .container div{
+
+            background-color: burlywood;
+            width: 20%;
+            height: 100px;
+        }
+        .container{
+            width: 600px;
+            height: 400px;
+            background-color: lightgray;
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            gap: 10px;
+            justify-content: flex-end;
+            align-items:space-around;
+            flex-wrap: wrap;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+<div><p>Flex-item</p></div>
+<div><p>Flex-item</p></div>
+<div><p>Flex-item</p></div>
+<div><p>Flex-item</p></div>
+<div><p>Flex-item</p></div>
+<div><p>Flex-item</p></div>
+    </div>
+</body>
+</html>

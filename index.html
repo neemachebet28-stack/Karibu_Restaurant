@@ -24,16 +24,39 @@ color: brown;
         a{
             margin-right: 50px;
         }
+       /* .ancestor{
+            position: relative;
+        }
+        .form_reservation{
+            position: relative;
+            top: 100 px;
+            left: 100 px;
+        }*/
+        .navbar ul{
+            list-style-type: none;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .navbar a{
+            text-decoration: none;
+            color: black;
+        }
+        nav{position: ;}
     </style>
 </head>
 
-<nav>
+<nav class="navbar">
 <ul>
     <li><a href="index.html">HOME</a></li>
     <li><a href="menu.html">MENU</a></li>
     <li><a href="OurServices..html">SERVICES</a></li>
     <li><a href="Contacts.html">CONTACTS</a></li>
 </nav>
+<header>
+
+</header>
 <body style="background-color: rgba(175, 218, 175, 0.733);">
     <h1 style="color: navy;font-size: 50; text-align: center;">Karibu Restaurant</h1>
     <img src="restaurant.jpg.jpeg" alt="Our Beautiful Restaurant" width="350" height="350" ">
@@ -77,13 +100,15 @@ color: brown;
 
 <h3 style="color:navy;text-align: center;">Popular Items
 </h3>
-<ol class="popular_items">
-    <li>Pilau</li>
-    <li>Chicken & Chips</li>
-    <li>Ugali & Sukuma</li>
-    <li>Chapati & Beans</li>
+<div>
+    <ol class="popular_items">
+        <li>Pilau</li>
+        <li>Chicken & Chips</li>
+        <li>Ugali & Sukuma</li>
+        <li>Chapati & Beans</li>
     
-</ol>
+    </ol>
+</div>
 <h3 style="color: navy;text-align: center;">Customer Login</h3>
 <form style="background-color: gray;">
     <label>Username:</label><br>
@@ -94,7 +119,7 @@ color: brown;
 </form>
 
 <h3 style="color: navy;text-align: center;">Make a Reservation</h3>
-<form style="background-color: gray;">
+<form style="background-color: gray;" class="form_reservation">
     <label>Name:</label><br>
     <input type="text" name="name"><br>
    <label>Email:</label><br>
