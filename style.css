@@ -3,7 +3,7 @@ h3{
 
     color: navy;
     font-size: 30px;
-    text-decoration: underline;
+    
     text-align: left;
 }
 /* index.html style*/
@@ -44,12 +44,11 @@ table ,tr,td,th{
 
 table{
     border-collapse: collapse;
+    
  
 }
-.form_reservation{
-position: absolute;
-top: 100px;
-left: 60px;
+
+
 }
 
 .popular_items{
